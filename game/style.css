@@ -1,0 +1,21 @@
+/* Emberfall Vale — the page around the game: dark, quiet, out of the way. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0d1520; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e8e8e8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { text-align: center; padding: 12px; }
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  background: #22301c;
+  border: 2px solid #3a4a2e;
+  border-radius: 6px;
+}
+#help { margin: 10px 0 0; font-size: 13px; color: #9aa8b8; }
